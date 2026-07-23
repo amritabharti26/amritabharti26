@@ -56,7 +56,7 @@
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark"
+    src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio&theme=dark"
     alt="Development Tools"
   />
 </p>
@@ -132,22 +132,6 @@
   <img
     src="https://streak-stats.demolab.com/?user=amritabharti26&theme=tokyonight&hide_border=true"
     alt="Amrita Bharti GitHub Streak"
-  />
-</p>
-
-<br>
-
----
-
-<!-- ===================== CONTRIBUTION ACTIVITY ===================== -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=amritabharti26&theme=react-dark&hide_border=true&area=true"
-    width="100%"
-    alt="Amrita Bharti Contribution Activity"
   />
 </p>
 
