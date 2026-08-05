@@ -38,7 +38,7 @@
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=dart,java,python,cpp&theme=dark"
+    src="https://skillicons.dev/icons?i=dart,java,cpp&theme=dark"
     alt="Languages"
   />
 </p>
@@ -66,7 +66,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/GetX-State%20Management-8A2BE2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/SQFlite-Local%20Database-C71585?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST-APIs-7F00FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Clean-Architecture-E100FF?style=for-the-badge"/>
 </p>
 
@@ -119,21 +118,6 @@
 ☕ Java + DSA              ███████████░░░░░░░
 🏗️ Clean Architecture     █████████░░░░░░░░░
 ```
-
-<br>
-
----
-
-<!-- ===================== GITHUB STREAK ===================== -->
-
-<h2 align="center">🔥 GitHub Streak</h2>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=amritabharti26&theme=tokyonight&hide_border=true"
-    alt="Amrita Bharti GitHub Streak"
-  />
-</p>
 
 <br>
 
